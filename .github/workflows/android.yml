@@ -29,6 +29,7 @@ jobs:
       - name: Android-Projekt erzeugen
         run: |
           npx cap add android
+          cp native/MainActivity.java android/app/src/main/java/de/oceanframework/klartextbackplot/MainActivity.java
           npx cap sync android
 
       - name: APK bauen (Debug, direkt installierbar)
